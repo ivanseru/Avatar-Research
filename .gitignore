@@ -1,0 +1,18 @@
+# R session artefacts
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Generated output (re-created by the analysis scripts)
+data/processed/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large binary files (Word / PDF / Excel docs — tracked separately if needed)
+*.docx
+*.pdf
+*.xlsx
