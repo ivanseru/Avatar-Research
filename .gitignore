@@ -4,8 +4,17 @@
 .Rproj.user/
 *.Rproj
 
+# Python artefacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.egg-info/
+
 # Generated output (re-created by the analysis scripts)
 data/processed/
+outputs/
 
 # OS files
 .DS_Store
